@@ -1,0 +1,11 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#1a1916"/>
+  
+  <path d="M24 10 C24 10 24 7 27 7 C30 7 30 10 30 10" stroke="white" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+  
+  <path d="M24 10 L14 28 L34 28 Z" stroke="white" stroke-width="1.6" stroke-linejoin="round" fill="none"/>
+  
+  <line x1="11" y1="28" x2="37" y2="28" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+  
+  <text x="24" y="40" text-anchor="middle" fill="white" font-size="7.5" font-weight="600" letter-spacing="1.5" font-family="'DM Mono', monospace">COS</text>
+</svg>
